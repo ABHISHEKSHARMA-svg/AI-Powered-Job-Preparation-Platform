@@ -1,5 +1,31 @@
-<<<<<<< HEAD
-# AI-Powered-Job-Preparation-Platform
-=======
-# AI-Powered-Job-Preparation-Platform.
->>>>>>> 73237836495a7b96dfbe5a26f8243f331ae54873
+# AI-Powered Job Preparation Platform
+
+## 📌 Project Overview
+This is a full-stack AI-powered platform that helps users prepare for jobs by providing authentication, practice features, and smart tools.
+
+---
+
+## 🚀 Features
+- 🔐 User Authentication (Login / Register)
+- 🎯 Job Preparation Tools
+- ⚡ Fast and responsive UI
+- 📊 Real-time data handling
+
+---
+
+## 🛠 Tech Stack
+### Frontend:
+- React.js
+- SCSS
+- Vite
+
+### Backend:
+- Node.js
+- Express.js
+
+### Database:
+- MongoDB (if used)
+
+---
+
+## 📂 Folder Structure
